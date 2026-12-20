@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/tennis-frontend/static/css/main.c5de0e50.css",
-    "main.js": "/tennis-frontend/static/js/main.3e51851f.js",
+    "main.js": "/tennis-frontend/static/js/main.69edafd1.js",
     "static/js/488.df8c367b.chunk.js": "/tennis-frontend/static/js/488.df8c367b.chunk.js",
     "index.html": "/tennis-frontend/index.html",
     "main.c5de0e50.css.map": "/tennis-frontend/static/css/main.c5de0e50.css.map",
-    "main.3e51851f.js.map": "/tennis-frontend/static/js/main.3e51851f.js.map",
+    "main.69edafd1.js.map": "/tennis-frontend/static/js/main.69edafd1.js.map",
     "488.df8c367b.chunk.js.map": "/tennis-frontend/static/js/488.df8c367b.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c5de0e50.css",
-    "static/js/main.3e51851f.js"
+    "static/js/main.69edafd1.js"
   ]
 }
