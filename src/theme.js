@@ -1,26 +1,23 @@
-// Roland Garros-inspired theme for Material UI
+// Material UI theme for the form controls and the admin tools.
+// The rest of the page is styled in App.css with CSS variables.
 import { createTheme } from '@mui/material/styles';
 
-const theme = createTheme({
-  palette: {
-    primary: {
-      main: '#e57200', // clay orange
+export default function makeTheme(mode = 'light') {
+  const dark = mode === 'dark';
+  return createTheme({
+    palette: {
+      mode,
+      primary: { main: dark ? '#ff7a33' : '#d9581a' },
+      secondary: { main: dark ? '#7aa7da' : '#3f6e9e' },
+      background: {
+        default: dark ? '#14161a' : '#f6f1e7',
+        paper: dark ? '#1d2026' : '#fffdf8',
+      },
     },
-    secondary: {
-      main: '#2e6e4c', // green
+    shape: { borderRadius: 10 },
+    typography: {
+      fontFamily: "'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+      button: { textTransform: 'none', fontWeight: 600 },
     },
-    background: {
-      default: '#f7f4ed', // off-white
-      paper: '#fff',
-    },
-    text: {
-      primary: '#2e2e2e',
-      secondary: '#2e6e4c',
-    },
-  },
-  typography: {
-    fontFamily: 'Roboto, Arial',
-  },
-});
-
-export default theme;
+  });
+}

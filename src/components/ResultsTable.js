@@ -75,8 +75,8 @@ export default function ResultsTable({ rows, onEdit, onDelete, order, orderBy, o
           </TableRow>
         </TableHead>
         <TableBody>
-          {stableSort(rows, getComparator(order, orderBy)).map((row, idx) => (
-            <React.Fragment key={idx}>
+          {stableSort(rows, getComparator(order, orderBy)).map((row) => (
+            <React.Fragment key={row._idx}>
               <TableRow>
                 <TableCell>{row.date}</TableCell>
                 <TableCell>{row.location}</TableCell>
@@ -86,20 +86,20 @@ export default function ResultsTable({ rows, onEdit, onDelete, order, orderBy, o
                 <TableCell>{row.set3 || ''}</TableCell>
                 <TableCell>{row.winner}</TableCell>
                 <TableCell align="center">
-                  <IconButton onClick={() => setOpenRow(openRow === idx ? null : idx)} size="small" color="inherit" title="Show Story">
-                    <ExpandMoreIcon style={{ transform: openRow === idx ? 'rotate(180deg)' : 'rotate(0deg)' }} />
+                  <IconButton onClick={() => setOpenRow(openRow === row._idx ? null : row._idx)} size="small" color="inherit" title="Show Story">
+                    <ExpandMoreIcon style={{ transform: openRow === row._idx ? 'rotate(180deg)' : 'rotate(0deg)' }} />
                   </IconButton>
-                  <IconButton onClick={() => onEdit(idx)} size="small" color="primary">
+                  <IconButton onClick={() => onEdit(row._idx)} size="small" color="primary">
                     <EditIcon />
                   </IconButton>
-                  <IconButton onClick={() => onDelete(idx)} size="small" color="secondary">
+                  <IconButton onClick={() => onDelete(row._idx)} size="small" color="secondary">
                     <DeleteIcon />
                   </IconButton>
                 </TableCell>
               </TableRow>
               <TableRow>
                 <TableCell style={{ paddingBottom: 0, paddingTop: 0 }} colSpan={headCells.length}>
-                  <Collapse in={openRow === idx} timeout="auto" unmountOnExit>
+                  <Collapse in={openRow === row._idx} timeout="auto" unmountOnExit>
                     <Box margin={1}>
                       <Typography variant="subtitle2" color="secondary">Story</Typography>
                       <Typography

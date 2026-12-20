@@ -96,7 +96,7 @@ export default function EntryDialog({ open, onClose, onSave, initialData }) {
           <MenuItem value="Draw">Draw</MenuItem>
         </TextField>
         <TextField
-          label="1st Set"
+          label="1st Set (Bence–Berec)"
           name="set1"
           value={form.set1}
           onChange={handleChange}
@@ -106,7 +106,7 @@ export default function EntryDialog({ open, onClose, onSave, initialData }) {
           inputProps={{ inputMode: 'text', pattern: '[0-6]-[0-6]' }}
         />
         <TextField
-          label="2nd Set"
+          label="2nd Set (Bence–Berec)"
           name="set2"
           value={form.set2}
           onChange={handleChange}
@@ -116,7 +116,7 @@ export default function EntryDialog({ open, onClose, onSave, initialData }) {
           inputProps={{ inputMode: 'text', pattern: '[0-6]-[0-6]' }}
         />
         <TextField
-          label="3rd Set"
+          label="3rd Set (Bence–Berec)"
           name="set3"
           value={form.set3}
           onChange={handleChange}
